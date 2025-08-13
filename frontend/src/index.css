@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", Arial, Helvetica, sans-serif;
+}
+
+a:any-link {
+    color: white;
+    text-decoration: none;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(45deg, #1d0000, #20205b);
+    color: white;
+}
+
+/* .layout {
+    
+} */
+
+.main-content {
+    margin: 75px 0 0 250px;
+    padding: 3rem;
+    height: calc(100vh - 75px);
+    overflow-y: auto;
+}

@@ -1,0 +1,66 @@
+.userlist {
+    display: flex;
+    flex-direction: column;
+}
+
+.userlist h1 {
+    margin-bottom: 2rem;
+}
+
+.userlist .table-container {
+    width: 100%;
+    height: 75vh;
+    overflow: auto;
+}
+
+.userlist table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.userlist table th,
+.userlist table td {
+    border: 1px solid white;
+    padding: 6px;
+    text-align: center;
+}
+
+.userlist table th {
+    position: sticky;
+    top: -2px;
+    z-index: 2;
+    padding: 12px;
+    background-color: lightblue;
+    color: black;
+}
+
+.userlist table tr:nth-child(even) {
+    background-color: gray;
+}
+
+.action-btns button {
+    border: none;
+    border-radius: 3px;
+    padding: 4px;
+    margin-right: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.action-btns button:hover {
+    opacity: 0.8;
+}
+
+.action-btns button:first-child {
+    background-color: seagreen;
+    color: white;
+}
+
+.action-btns button:last-child {
+    background-color: red;
+    color: white;
+}
+
+::-webkit-scrollbar {
+    width: 2px;
+}

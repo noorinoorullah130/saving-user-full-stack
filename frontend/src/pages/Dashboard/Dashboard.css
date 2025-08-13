@@ -1,0 +1,32 @@
+.dashboard {
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard h1 {
+    margin-bottom: 2rem;
+}
+
+.dashboard .summaries {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 2.5rem;
+}
+
+.summaries .summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: auto;
+    height: 100px;
+    padding: 1rem;
+    background-color: red;
+    border-radius: 10px;
+}
+
+.dashboard .overview {
+    margin-top: 2rem;
+    padding: 2rem;
+}

@@ -1,0 +1,14 @@
+.newuser {
+    display: flex;
+    flex-direction: column;
+}
+
+.newuser h1 {
+    margin-bottom: 3rem;
+}
+
+.newuser form {
+    margin: 0 auto;
+    display: flex;
+    width: 500px;
+}
